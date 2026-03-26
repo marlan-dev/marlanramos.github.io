@@ -1,127 +1,132 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>Portfólio</title>
 </head>
+
 <body>
-  <body>
-    <!-- Cabeçalho principal da página -->
-    <header>
-      <h1>Marlan Ramos</h1>
-      <h2>Estudante de Desenvolvimento Front-End</h2>
-      <p>
-        Olá! Estou aprendendo a criar páginas para a web e este é o meu primeiro portfólio.
-        Feito com <strong>muito estudo</strong> e <em>muita vontade de aprender</em>.
-      </p>
-    </header>
-  
-    <hr/>
-    <!-- Menu de navegação -->
-     <nav>
-        <ul>
-          <li><a href="#">Sobre</a></li>
-          <li><a href="#">Habilidades</a></li>
-          <li><a href="#">Scripts</a></li>
-          <li><a href="#">Contato</a></li>
-        </ul>
-      </nav>
+
+  <!-- Cabeçalho principal da página -->
+  <header id="topo">
+    <h1>Marlan Ramos</h1>
+    <h2>Estudante de Desenvolvimento Front-End</h2>
+    <p>
+      Olá! Estou aprendendo a criar páginas para a web e este é o meu primeiro portfólio.
+      Feito com <strong>muito estudo</strong> e <em>muita vontade de aprender</em>.
+    </p>
+  </header>
+
+  <hr/>
+
+  <!-- Menu de navegação -->
+  <nav>
+    <a href="#topo">Início</a> |
+    <a href="#sobre">Sobre</a> |
+    <a href="#habilidades">Habilidades</a> |
+    <a href="#scripts">Scripts</a> |
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <hr/>
+
   <!-- Sobre mim -->
-    <hr/>
-      <section>
-        <h2>Sobre mim</h2>
-      
+  <section id="sobre">
+    <h2>Sobre mim</h2>
+
+    <p>
+      Meu nome é Marlan, tenho 16 anos e estou iniciando minha jornada no desenvolvimento front-end.
+    </p>
+
+    <p>
+      Atualmente estou aprendendo <mark>HTML</mark> e em breve começo a estudar CSS e JavaScript.
+    </p>
+
+    <p>
+      Nos meus momentos livres gosto de jogos, academia e tecnologia.
+    </p>
+  </section>
+
+  <hr/>
+
+  <!-- Habilidades -->
+  <section id="habilidades">
+    <h2>Habilidades</h2>
+    <ul>
+      <li>Desenvolvedor Junior de back-end</li>
+    </ul>
+  </section>
+
+  <hr/>
+
+  <!-- Meus Scripts -->
+  <section id="scripts">
+    <h2>Meus Scripts</h2>
+
+    <p>
+      Esses são alguns exercícios que desenvolvi durante o estudo de lógica de programação com JavaScript.
+    </p>
+
+    <ol>
+      <li>
+        <strong>Par ou Ímpar</strong>
+        <p>Script que recebe um número e diz se ele é par ou ímpar.</p>
+        <a href="scripts/par-impar.js" target="_blank">Ver o código</a>
+      </li>
+
+      <li>
+        <strong>Calculadora Simples</strong>
+        <p>Script que realiza as quatro operações matemáticas básicas.</p>
+        <a href="scripts/calculadora.js" target="_blank">Ver o código</a>
+      </li>
+    </ol>
+  </section>
+
+  <hr/>
+
+  <!-- Contato -->
+  <section id="contato">
+    <h2>Contato</h2>
+
+    <p>Você pode me encontrar nos seguintes canais:</p>
+
+    <ul>
+      <li>
+        Instagram:
+        <a href="https://instagram.com/mr_souza.r" target="_blank">
+          instagram.com/mr_souza.r
+        </a>
+      </li>
+
+      <li>
+        LinkedIn:
+        <a href="https://linkedin.com/in/seu-perfil" target="_blank">
+          linkedin.com/in/seu-perfil
+        </a>
+      </li>
+
+      <li>
+        GitHub:
+        <a href="https://github.com/marlan-dev" target="_blank">
+          github.com/marlan-dev
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <hr/>
+
+  <!-- Rodapé -->
+      <footer>
         <p>
-          Meu nome é Marlan, tenho 16 anos e estou iniciando minha jornada no desenvolvimento front-end.
+          Feito com <strong>HTML</strong> por Marlan Ramos © 2026
         </p>
-      
-        <p>
-          Atualmente estou aprendendo <mark>HTML</mark> e em breve começo a estudar CSS e JavaScript.
-        </p>
-      
-        <p>
-          Nos meus momentos livres gosto de [hobby1], [hobby2] e [hobby3].
-        </p>
-      </section>
+
+        <a href="#topo">Voltar ao topo</a>
+      </footer>
+
       <hr/>
 
-   <!-- Habilidades -->
-      <section>
-        <h2>Habilidades</h2>
-        <ul>
-          <li>Desenvolvedor Junior de back end</li>
-        </ul>
-      </section>
-      <hr/>
-    
-    <!-- Meus Scripts -->
-        <section>
-          <h2>Meus Scripts</h2>
-
-          <p>
-            Esses são alguns exercícios que desenvolvi durante o estudo de lógica de programação com JavaScript.
-          </p>
-
-          <ol>
-            <li>
-              <strong>Par ou Ímpar</strong>
-              <p>Script que recebe um número e diz se ele é par ou ímpar.</p>
-              <a href="scripts/par-impar.js" target="_blank">Ver o código</a>
-            </li>
-
-            <li>
-              <strong>Calculadora Simples</strong>
-              <p>Script que realiza as quatro operações matemáticas básicas.</p>
-              <a href="scripts/calculadora.js" target="_blank">Ver o código</a>
-            </li>
-        </ol>
-      </section>
-
-      <hr/>
-
-      <!-- Contato -->
-          <section>
-            <h2>Contato</h2>
-
-            <p>Você pode me encontrar nos seguintes canais:</p>
-
-            <ul>
-              <li>
-                Instagram:
-                <a href="https://instagram.com/mr_souza.r" target="_blank">
-                  instagram.com/mr_souza.r
-                </a>
-              </li>
-
-              <li>
-                LinkedIn:
-                <a href="https://linkedin.com/in/seu-perfil" target="_blank">
-                  linkedin.com/in/seu-perfil
-                </a>
-              </li>
-
-              <li>
-                GitHub:
-                <a href="https://github.com/marlan-dev" target="_blank">
-                  github.com/marlan-dev
-                </a>
-              </li>
-            </ul>
-          </section>
-
-<hr/>
-
-        <!-- Rodapé -->
-<footer>
-  <p>
-    Feito com <strong>HTML</strong> por marlan ramos © 2026
-  </p>
-
-  <a href="#topo">Voltar ao topo</a>
-</footer>
-
-<hr/>
-
-
-            </body>
+</body>
+</html>
